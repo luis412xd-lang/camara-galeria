@@ -20,6 +20,25 @@
     },
     "web": {
       "favicon": "./assets/favicon.png"
-    }
+    },
+    "plugins": [
+      "expo-video",
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "Permitir acceso a la cámara para tomar fotos y videos",
+          "microphonePermission": "Permitir acceso al micrófono para grabar videos con sonido",
+          "recordAudioAndroid": true
+        }
+      ],
+      [
+        "expo-media-library",
+        {
+          "photosPermission": "Acceso a fotos para la práctica",
+          "savePhotosPermission": "Permitir guardar fotos y videos de la práctica",
+          "granularPermissions": []
+        }
+      ]
+    ]
   }
 }
